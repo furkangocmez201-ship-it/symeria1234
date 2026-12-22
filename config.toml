@@ -1,0 +1,10 @@
+project_id = "symeria"
+
+[functions.admin-products]
+verify_jwt = false
+
+[functions.check-affiliate-link]
+verify_jwt = false
+
+[functions.admin-review]
+verify_jwt = false
